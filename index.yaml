@@ -13,6 +13,16 @@ entries:
     version: 0.0.1
   ecosystem:
   - apiVersion: v2
+    created: "2026-12-14T18:16:00.811371434Z"
+    description: Galasa Ecosystem
+    digest: 721ddd1929c09ba95d6f60ab83208f6eff7f4bef99cec18913c446caf27617a1
+    home: galasa.dev
+    name: ecosystem
+    type: application
+    urls:
+    - https://github.com/galasa-dev/helm/releases/download/ecosystem-2.0.0/ecosystem-2.0.0.tgz
+    version: 2.0.0
+  - apiVersion: v2
     created: "2026-11-10T16:32:50.140100838Z"
     description: Galasa Ecosystem
     digest: 5b0181f29a3457e5f86552634f73fb230fcd9320216636e1b76d92c85575b5ec
@@ -352,4 +362,4 @@ entries:
     urls:
     - https://github.com/galasa-dev/helm/releases/download/ecosystem-0.0.1/ecosystem-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-10T16:32:50.140483692Z"
+generated: "2026-12-14T18:16:00.811671709Z"
