@@ -53,7 +53,7 @@ jobs:
       run: |
         kubectl apply -f https://github.com/kubernetes-sigs/gateway-api/releases/latest/download/standard-install.yaml
 
-        helm repo add istio https://istio-release.storage.googleapis.com/charts
+        helm repo add istio https://blob.istio.io/istio-release/charts
         helm repo update
         helm install istio-base istio/base \
           --namespace istio-system \
